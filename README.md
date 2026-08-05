@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi, I am an AI Engineer 👋
 
 <!--
 **aman-student2001/aman-student2001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
